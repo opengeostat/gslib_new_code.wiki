@@ -6,7 +6,7 @@ To use in OpenMP you need to keep in mind that each tread has its own random num
 
 see also https://software.intel.com/content/www/us/en/develop/documentation/fortran-compiler-oneapi-dev-guide-and-reference/top/language-reference/a-to-z-reference/q-to-r/random-number.html
 
-see also `RANDOM_INIT` at https://gcc.gnu.org/onlinedocs/gcc-10.3.0/gfortran/RANDOM_005fINIT.html#RANDOM_005fINIT. Only works for gfortran 9 or above (2018 std). 
+see also `RANDOM_INIT` at https://gcc.gnu.org/onlinedocs/gcc-10.3.0/gfortran/RANDOM_005fINIT.html#RANDOM_005fINIT. Only works for gfortran 9 or above (2018 std) and it is intended for coarrays. 
 
 This example always produces the same sequence of random numbers in each run, for each tread. The trick is using the same seed. However, I don know how to produce a different sequence of a random numbers in each tread, with its own private seed.
 
