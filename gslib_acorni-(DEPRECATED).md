@@ -137,4 +137,4 @@ end program
  Hello from process:            1  0.499919236
 ```
 
-with `l = 100000000` the program fails (the mean is 0.167772159), not sure why. 
+with `l = 100000000` the program fails (the mean is 0.167772159), due to precision in summation. Using real*8 fix the problem.  
